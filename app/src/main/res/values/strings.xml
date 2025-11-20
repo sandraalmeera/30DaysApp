@@ -1,0 +1,159 @@
+<resources>
+    <string name="app_name">30 Days App</string>
+
+    <!-- Judul Aplikasi -->
+    <string name="_30_days_of_being_text">30 Days of Being</string>
+
+    <!-- Format: Day {number} -->
+    <string name="day_text">Day %1$d</string>
+
+    <!-- Day 1: Reading Time -->
+    <string name="reading_title">Reading Time</string>
+    <string name="reading_ref">Take time to read and expand your knowledge</string>
+    <string name="reading_desc">Spend quality time reading your favorite book or discover a new story today. Reading enriches your mind and opens new worlds of imagination.</string>
+
+    <!-- Day 2: Capture the Moment -->
+    <string name="capture_title">Capture the Moment</string>
+    <string name="capture_ref">Photography is the art of frozen time</string>
+    <string name="capture_desc">Take beautiful photos and capture memories that will last forever. Document the special moments in your life through your lens.</string>
+
+    <!-- Day 3: Go for a Walk -->
+    <string name="walk_title">Go for a Walk</string>
+    <string name="walk_ref">Walking is the best medicine</string>
+    <string name="walk_desc">Enjoy a refreshing walk and breathe in the fresh air around you. Connect with nature and clear your mind.</string>
+
+    <!-- Day 4: Ice Cream Treat -->
+    <string name="icecream_title">Ice Cream Treat</string>
+    <string name="icecream_ref">Life is short, eat dessert first</string>
+    <string name="icecream_desc">Treat yourself to your favorite ice cream flavor and enjoy the sweetness. Sometimes a little indulgence is all you need.</string>
+
+    <!-- Day 5: Rest & Recharge -->
+    <string name="rest_title">Rest &amp; Recharge</string>
+    <string name="rest_ref">Rest is not idleness</string>
+    <string name="rest_desc">Take a break from your busy schedule and recharge your energy. Give yourself permission to rest and rejuvenate.</string>
+
+    <!-- Day 6: Flower Gardening -->
+    <string name="gardening_title">Flower Gardening</string>
+    <string name="gardening_ref">To plant a garden is to believe in tomorrow</string>
+    <string name="gardening_desc">Plant and care for beautiful flowers in your garden. Connect with nature and watch your garden bloom.</string>
+
+    <!-- Day 7: Deep Sleep Day -->
+    <string name="sleep_title">Deep Sleep Day</string>
+    <string name="sleep_ref">Sleep is the golden chain that binds health</string>
+    <string name="sleep_desc">Get a full night of deep, restful sleep to rejuvenate your body and mind. Quality sleep is essential for wellness.</string>
+
+    <!-- Day 8: Musical Flow Mode -->
+    <string name="music_title">Musical Flow Mode</string>
+    <string name="music_ref">Play with passion — every note brings you closer to mastery</string>
+    <string name="music_desc">Instrument practice session to refine technique, deepen musical expression, and strengthen rhythm control.</string>
+
+    <!-- Day 9: Pool Relaxation -->
+    <string name="pool_title">Pool Relaxation</string>
+    <string name="pool_ref">Water is the driving force of all nature</string>
+    <string name="pool_desc">Relax by the pool and enjoy a refreshing swim. Let the water wash away your stress and worries.</string>
+
+    <!-- Day 10: Beach Day -->
+    <string name="beach_title">Beach Day</string>
+    <string name="beach_ref">The ocean stirs the heart</string>
+    <string name="beach_desc">Spend the day at the beach, feel the sand and enjoy the waves. Experience the healing power of the sea.</string>
+
+    <!-- Day 11: Coding Session -->
+    <string name="coding_title">Coding Session</string>
+    <string name="coding_ref">Code is poetry</string>
+    <string name="coding_desc">Work on your coding projects and build something amazing. Turn your ideas into reality through programming.</string>
+
+    <!-- Day 12: Strawberry Mood -->
+    <string name="strawberry_title">Strawberry Mood</string>
+    <string name="strawberry_ref">Life is sweet like strawberries</string>
+    <string name="strawberry_desc">Enjoy fresh strawberries and embrace the sweet moments of life. Savor the natural sweetness and joy.</string>
+
+    <!-- Day 13: Skateboard Fun -->
+    <string name="skateboard_title">Skateboard Fun</string>
+    <string name="skateboard_ref">Skateboarding is not a crime</string>
+    <string name="skateboard_desc">Hit the streets on your skateboard and enjoy the ride. Feel the freedom and thrill of skating.</string>
+
+    <!-- Day 14: Safari Adventure -->
+    <string name="safari_title">Safari Adventure</string>
+    <string name="safari_ref">Adventure awaits in the wild</string>
+    <string name="safari_desc">Explore wildlife and nature on an exciting safari adventure. Discover the beauty of animals in their natural habitat.</string>
+
+    <!-- Day 15: Find a New Song -->
+    <string name="newsong_title">Find a New Song</string>
+    <string name="newsong_ref">Music is the soundtrack of your life</string>
+    <string name="newsong_desc">Discover new music and add fresh songs to your playlist. Expand your musical horizons with new artists.</string>
+
+    <!-- Day 16: Snack & Chill -->
+    <string name="snack_title">Snack &amp; Chill</string>
+    <string name="snack_ref">Good food, good mood</string>
+    <string name="snack_desc">Relax with your favorite snacks and unwind. Take time to enjoy simple pleasures and comfort foods.</string>
+
+    <!-- Day 17: Learn to Cook -->
+    <string name="learncook_title">Learn to Cook</string>
+    <string name="learncook_ref">Cooking is love made visible</string>
+    <string name="learncook_desc">Try a new recipe and learn to cook something delicious. Develop your culinary skills and creativity.</string>
+
+    <!-- Day 18: Try a New Style -->
+    <string name="newstyle_title">Try a New Style</string>
+    <string name="newstyle_ref">Fashion is what you buy, style is what you do</string>
+    <string name="newstyle_desc">Experiment with a new fashion style and express yourself. Step out of your comfort zone and try something bold.</string>
+
+    <!-- Day 19: Food Hunt -->
+    <string name="foodhunt_title">Food Hunt</string>
+    <string name="foodhunt_ref">Adventure is out there, and so is food</string>
+    <string name="foodhunt_desc">Go on a food adventure and try new cuisines. Explore different flavors and culinary traditions.</string>
+
+    <!-- Day 20: Painting Mood On -->
+    <string name="painting_title">Painting Mood On</string>
+    <string name="painting_ref">Every stroke brings you closer to your masterpiece</string>
+    <string name="painting_desc">Creative painting session to explore color expression, improve technique, and relax the mind.</string>
+
+    <!-- Day 21: PlayStation Time -->
+    <string name="playstation_title">PlayStation Time</string>
+    <string name="playstation_ref">Gaming is not just a hobby, it\'s a lifestyle</string>
+    <string name="playstation_desc">Play your favorite video games and have fun. Immerse yourself in virtual worlds and epic adventures.</string>
+
+    <!-- Day 22: Fashion Week Vibes -->
+    <string name="fashion_title">Fashion Week Vibes</string>
+    <string name="fashion_ref">Style is a way to say who you are</string>
+    <string name="fashion_desc">Feel like you are at fashion week with your stylish outfits. Express yourself through fashion and confidence.</string>
+
+    <!-- Day 23: Gym Grind Time -->
+    <string name="workout_title">Gym Grind Time</string>
+    <string name="workout_ref">Show up for yourself — progress starts with consistency.</string>
+    <string name="workout_desc">Full-body workout session to build strength, improve stamina, and boost overall energy.</string>
+
+    <!-- Day 24: Hang Out with Friends -->
+    <string name="hangout_title">Hang Out with Friends</string>
+    <string name="hangout_ref">Friends are the family we choose</string>
+    <string name="hangout_desc">Spend quality time with friends and create fun memories. Strengthen your bonds through shared experiences.</string>
+
+    <!-- Day 25: Cosplay Day -->
+    <string name="cosplay_title">Cosplay Day</string>
+    <string name="cosplay_ref">Become the character you love</string>
+    <string name="cosplay_desc">Dress up as your favorite character and embrace your creativity. Express your passion for your favorite stories.</string>
+
+    <!-- Day 26: Rainy Playtime -->
+    <string name="rainy_title">Rainy Playtime</string>
+    <string name="rainy_ref">Let the rain wash away yesterday</string>
+    <string name="rainy_desc">Enjoy indoor activities and play games on a rainy day. Find joy in cozy moments during rainy weather.</string>
+
+    <!-- Day 27: Movie Night -->
+    <string name="movie_title">Movie Night</string>
+    <string name="movie_ref">Movies are windows to different worlds</string>
+    <string name="movie_desc">Watch your favorite movies and enjoy a cozy night in. Escape into stories and relax with entertainment.</string>
+
+    <!-- Day 28: Learn a New Dance -->
+    <string name="dance_title">Learn a New Dance</string>
+    <string name="dance_ref">Dance like nobody\'s watching</string>
+    <string name="dance_desc">Try learning a new dance routine and move to the beat. Express yourself through movement and rhythm.</string>
+
+    <!-- Day 29: Finish the Work -->
+    <string name="finishwork_title">Finish the Work</string>
+    <string name="finishwork_ref">The satisfaction of completion</string>
+    <string name="finishwork_desc">Complete your pending tasks and feel accomplished. Experience the pride of finishing what you started.</string>
+
+    <!-- Day 30: Buy a New Dress -->
+    <string name="newdress_title">Buy a New Dress</string>
+    <string name="newdress_ref">Dress how you want to be addressed</string>
+    <string name="newdress_desc">Treat yourself to a new dress and feel fabulous. Celebrate yourself with something special.</string>
+</resources>
